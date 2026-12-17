@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "frame": 0,
+  "spec": {
+    "name": "方案 A BC1 · 拆装",
+    "width": 65,
+    "height": 55,
+    "dpi": 500,
+    "font": "Arial",
+    "number": 8,
+    "title": 6,
+    "diameter": 4.8,
+    "line": 0.5,
+    "halo": 2.0,
+    "margin": 1.5,
+    "corner": 2.2,
+    "arrow": "#111111",
+    "prefix": "",
+    "show": true
+  },
+  "dpi": 500,
+  "title": "Sample",
+  "split": false,
+  "panels": [
+    {
+      "path": "sample.jpg",
+      "z": 1.0,
+      "u": 0.5,
+      "v": 0.5,
+      "ref": "",
+      "flip": false
+    },
+    {
+      "path": "",
+      "z": 1.0,
+      "u": 0.5,
+      "v": 0.5,
+      "ref": "",
+      "flip": false
+    }
+  ],
+  "items": [
+    {
+      "kind": "编号",
+      "x": 220,
+      "y": 125,
+      "w": 48,
+      "h": 48,
+      "angle": 0,
+      "ax": 150,
+      "ay": 195,
+      "label": "1",
+      "color": "#111111",
+      "stroke": 3,
+      "locked": false,
+      "visible": true,
+      "mirror": false,
+      "src": {
+        "path": "",
+        "z": 1.0,
+        "u": 0.5,
+        "v": 0.5,
+        "ref": "",
+        "flip": false
+      },
+      "zoom": 2,
+      "parent": "",
+      "id": "example"
+    }
+  ],
+  "showTitle": true
+}
